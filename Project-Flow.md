@@ -1,1 +1,15 @@
-hello world
+Feature List And Distribution :
+Team member : MST Labonno Rahman Oishy(ID: 2254901107)
+1. Admin Panel Features
+Access Management
+Sign-Up / Registration
+2.System Maintenance & Audit
+Team Member : Nasrat Jahan
+1.Child Welfare & Other Properties Monitoring
+Education Enrollment & Progress
+2.Nutrition & Food Monitoring
+Team Member : Rabeya Islam Rima
+1. NGO Worker Data & Monitoring Management
+ NGO Worker Dashboard
+2. Reports & Monitoring (NGO Level)
+
