@@ -1,4 +1,5 @@
 
+
 ![Project-Flow](https://github.com/user-attachments/assets/c52e6e62-6969-43ee-863d-719e6203bd8c)
 
 
@@ -16,4 +17,7 @@ Team Member : Rabeya Islam Rima
 1. NGO Worker Data & Monitoring Management
  NGO Worker Dashboard
 2. Reports & Monitoring (NGO Level)
+
+Member 2 UI Design:
+![NasratUI](https://github.com/user-attachments/assets/8db43d1d-69ea-4b33-aa17-5bc7f541882d)
 
