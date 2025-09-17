@@ -27,3 +27,9 @@ Member 2 UI Design:
 
 Member 3 UI Design:
 ![rimaui](https://github.com/user-attachments/assets/ced99ad9-7502-401f-92d6-24e95146ebc4)
+
+Member 4 UI Design:
+![SunehraUI](https://github.com/user-attachments/assets/6665b49b-2736-4e5f-9e78-022b90bdf038)
+
+Member 5 UI Design:
+![AmeerUI](https://github.com/user-attachments/assets/23cec0f8-0d47-4012-abc5-10ed2de46aef)
