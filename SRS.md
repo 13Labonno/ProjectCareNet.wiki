@@ -299,18 +299,18 @@ Adequate local server resources (XAMPP) and periodic internet connectivity are a
 ---
 # Chapter 3: Functional Requirements and User Stories
 
-## Admin Panel Features
+## 3.1 Admin Panel Features
 
-### Access Management
+### 3.1.1 Access Management
 
 #### Sign-Up / Registration
 **User Story:** As a registered user, I want to log in securely so I can access features based on my role.
 
 **Success:**
-- Credentials are verified.
-- User is redirected to the correct dashboard.
-- Access is limited to assigned modules.
-- Session tokens are generated for secure authentication.
+1. Credentials are verified.
+2. User is redirected to the correct dashboard.
+3. Access is limited to assigned modules.
+4. Session tokens are generated for secure authentication.
 
 **Failure:**
 - Invalid credentials show an error message.
