@@ -13,7 +13,7 @@ Submitted to
 Dr. Md. Musfique Anwar, Professor, CSE, JU
 Md. Sazzadul Islam Prottasha, Lecturer, ICT, BUP
  
-<img width="100" height="100" alt="BUPlogo" src="https://github.com/user-attachments/assets/bfc06a0d-5a1c-4f61-ae5d-43a9f6c3bf23" />
+<img width="200" height="200" alt="BUPlogo" src="https://github.com/user-attachments/assets/bfc06a0d-5a1c-4f61-ae5d-43a9f6c3bf23" />
 
 Information and Communication Engineering
 Bangladesh University of Professionals
