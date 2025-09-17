@@ -18,6 +18,12 @@ Team Member : Rabeya Islam Rima
  NGO Worker Dashboard
 2. Reports & Monitoring (NGO Level)
 
+Member 1 UI Design:
+![OishyUI](https://github.com/user-attachments/assets/8c2f201c-bb85-408e-9473-9cfe6c30eece)
+
+
 Member 2 UI Design:
 ![NasratUI](https://github.com/user-attachments/assets/8db43d1d-69ea-4b33-aa17-5bc7f541882d)
 
+Member 3 UI Design:
+![rimaui](https://github.com/user-attachments/assets/ced99ad9-7502-401f-92d6-24e95146ebc4)
