@@ -299,332 +299,389 @@ Adequate local server resources (XAMPP) and periodic internet connectivity are a
 ---
 # Chapter 3: Functional Requirements and User Stories
 
-## 3.1 Admin Panel Features
+## Admin Panel Features
 
-### 3.1.1 Access Management
+### Access Management
 
 #### Sign-Up / Registration
-**User Story:** As a registered user, I want to log in securely so I can access features based on my role.  
-**Success Criteria:**
+**User Story:** As a registered user, I want to log in securely so I can access features based on my role.
+
+**Success:**
 - Credentials are verified.
 - User is redirected to the correct dashboard.
 - Access is limited to assigned modules.
-- Session tokens are generated for secure authentication.  
-**Failure Conditions:**
+- Session tokens are generated for secure authentication.
+
+**Failure:**
 - Invalid credentials show an error message.
 - Multiple failed attempts temporarily lock the account.
 - Unapproved accounts cannot log in.
 
 #### Password Recovery
-**User Story:** As a user, I want to reset my password securely if I forget it.  
-**Success Criteria:**
+**User Story:** As a user, I want to reset my password securely if I forget it.
+
+**Success:**
 - Password reset link sent to registered email.
 - User updates password securely.
-- Database reflects new password.  
-**Failure Conditions:**
+- Database reflects new password.
+
+**Failure:**
 - Unregistered emails cannot request password recovery.
 - Expired or invalid links require a new request.
 
 #### Access Management (Administrator) - Login
-**User Story:** As an admin, I want to log in securely to manage users and oversee system operations.  
-**Success Criteria:**
+**User Story:** As an admin, I want to log in securely to manage users and oversee system operations.
+
+**Success:**
 - Admin enters credentials → Verified → Full control panel access.
-- Can assign roles, reset passwords, deactivate accounts.  
-**Failure Conditions:**
+- Can assign roles, reset passwords, deactivate accounts.
+
+**Failure:**
 - Invalid login details trigger an error message.
 - Unauthorized access attempts are logged.
 
 #### System Maintenance & Audit
-**User Story:** As an admin or auditor, I want to back up data, restore it, and track user activity for compliance.  
-**Success Criteria:**
+**User Story:** As an admin or auditor, I want to back up data, restore it, and track user activity for compliance.
+
+**Success:**
 - Scheduled backups → Restore points created.
-- User actions logged → Audit reports generated.  
-**Failure Conditions:**
+- User actions logged → Audit reports generated.
+
+**Failure:**
 - Backup fails if server/database offline.
 - Unauthorized users cannot access logs.
 
 ---
 
-## 3.2 Child Welfare & Other Properties Monitoring
+## Child Welfare & Other Properties Monitoring
 
 ### Education Enrollment & Progress
-**User Story:** As a worker, I want to log school enrollment, attendance, and progress for children.  
-**Success Criteria:**
+**User Story:** As a worker, I want to log school enrollment, attendance, and progress for children.
+
+**Success:**
 - Enrollment and progress recorded in the system.
 - Alerts generated for irregular attendance.
-- Reports available for admin and supervisors.  
-**Failure Conditions:**
+- Reports available for admin and supervisors.
+
+**Failure:**
 - Missing or inconsistent data triggers validation errors.
 
 ### Nutrition & Food Monitoring
-**User Story:** As a worker, I want to track diet patterns and provide suggestions for nutrition improvements.  
-**Success Criteria:**
+**User Story:** As a worker, I want to track diet patterns and provide suggestions for nutrition improvements.
+
+**Success:**
 - Nutrition records saved → Alerts for deficiencies.
-- Reports on diet compliance generated.  
-**Failure Conditions:**
+- Reports on diet compliance generated.
+
+**Failure:**
 - Invalid diet logs rejected.
 - Alerts not sent until valid data is recorded.
 
 ### General Welfare (Clothing, Shelter, Rights)
-**User Story:** As a worker, I want to monitor clothing, shelter, and rights to ensure overall child well-being.  
-**Success Criteria:**
+**User Story:** As a worker, I want to monitor clothing, shelter, and rights to ensure overall child well-being.
+
+**Success:**
 - Data stored → Alerts if standards not met.
-- Admin receives welfare summary reports.  
-**Failure Conditions:**
+- Admin receives welfare summary reports.
+
+**Failure:**
 - Incomplete or inconsistent data is rejected.
 
 ---
 
-## 3.3 Health Specialist Features
+## Health Specialist Features
 
-### 9.1 Child Health Profile & Medical History
-**User Story:** Parent/guardian will create and update child’s health profile so doctors and NGO workers can view medical history before treatment.  
-**Success Criteria:**
-- Parents input details (blood group, allergies, chronic illnesses).
-- Doctors append diagnoses or prescriptions.
-- Records stored securely with timestamps.  
-**Failure Conditions:**
-- Invalid or incomplete inputs rejected.
+### Child Health Profile & Medical History
+**User Story:** Parent/guardian will create and update child’s health profile so that doctors and NGO workers can view medical history before giving treatment.
+
+**Success:**
+- Parents can input details (blood group, allergies, chronic illnesses).
+- Doctors can append diagnoses or prescriptions.
+- Records are stored securely with timestamps.
+
+**Failure:**
+- Invalid or incomplete inputs are rejected.
 - Unauthorized users cannot access detailed health records.
 - Database errors prevent saving records.
 
-### 9.2 Vaccination Scheduling & Tracking
-**User Story:** Parent will see their child’s vaccination schedule and get reminders so that no dose is missed.  
-**Success Criteria:**
-- Auto-generates vaccination timeline based on child’s age.
+### Vaccination Scheduling & Tracking
+**User Story:** Parent will be able to see their child’s vaccination schedule and get reminders so that no dose is missed.
+
+**Success:**
+- App auto-generates vaccination timeline based on child’s age.
 - Sends notifications before each due date.
-- Doctors can mark doses as “Completed.”  
-**Failure Conditions:**
+- Doctors can mark doses as “Completed.”
+
+**Failure:**
 - Incorrect child age prevents timeline generation.
 - Notifications fail if rules are missing.
 - Unauthorized users cannot update vaccination status.
 
-### 9.3 Illness & Treatment Logging (Follow-ups)
-**User Story:** As a doctor/health worker, I want to log illnesses and treatments for follow-ups.  
-**Success Criteria:**
-- Records diagnosis, prescribed medicine, recovery notes.
-- Parents receive alerts for follow-up visits.
-- Historical data accessible for analysis.  
-**Failure Conditions:**
-- Invalid entries rejected.
-- Alerts fail if rules are missing.
-- Unauthorized access to treatment logs blocked.
+### Illness & Treatment Logging (Follow-ups)
+**User Story:** As a doctor/health worker, I want to log illnesses and treatments so that follow-ups can be planned.
 
-### 9.4 Sensitive Data Handling & Audit
-**User Story:** As a system admin, I want health data access to be role-based to maintain privacy.  
-**Success Criteria:**
+**Success:**
+- Records diagnosis, prescribed medicine, and recovery notes.
+- Parents receive alerts for follow-up visits.
+- Historical data is accessible for analysis.
+
+**Failure:**
+- Invalid entries are rejected.
+- Alerts fail if notification rules are missing.
+- Unauthorized access to treatment logs is blocked.
+
+### Sensitive Data Handling & Audit
+**User Story:** As a system admin, I want health data access to be role-based so that privacy is maintained.
+
+**Success:**
 - Only parents & doctors see detailed records.
 - NGO/teachers see anonymized data.
-- Audit logs track access with timestamps.  
-**Failure Conditions:**
-- Unauthorized access attempts blocked.
+- Audit logs track access with timestamps.
+
+**Failure:**
+- Unauthorized access attempts are blocked.
 - Incomplete audit logs prevent tracking.
 - Data corruption prevents record retrieval.
 
-### 9.5 Reporting (Health Metrics & Exports)
-**User Story:** As a health specialist, I want to generate reports of vaccination/health status to detect neglected cases.  
-**Success Criteria:**
+### Reporting (Health Metrics & Exports)
+**User Story:** As a Health specialist, I want to generate reports of vaccination/health status so that neglected cases can be detected.
+
+**Success:**
 - Generates district-wise reports.
 - Supports export to PDF/Excel.
-- Data visualizations (charts, graphs) are accurate.  
-**Failure Conditions:**
+- Data visualizations (charts, graphs) are accurate.
+
+**Failure:**
 - Invalid filters trigger error messages.
 - Offline database prevents report generation.
 - Attempts to access other districts’ reports are denied.
 
 ---
 
-## 3.3.1 Nutrition & Maternal Health Monitoring
+## Nutrition & Maternal Health Monitoring
 
-### 10.1 Child Nutrition & Growth Monitoring
-**User Story:** Parents log child’s height, weight, and nutrition to track growth.  
-**Success Criteria:**
+### Child Nutrition & Growth Monitoring
+**User Story:** Parents will log their child’s height, weight, and nutrition so that growth can be tracked over time.
+
+**Success:**
 - Growth charts auto-generated.
-- Alerts if weight/height below WHO standards.
-- Parents receive nutrition recommendations.  
-**Failure Conditions:**
-- Invalid or incomplete entries rejected.
-- Alerts fail if rules missing.
+- Alerts if weight/height is below WHO standards.
+- Parents receive nutrition recommendations.
+
+**Failure:**
+- Invalid or incomplete entries are rejected.
+- Alerts fail if rules are missing.
 - Unauthorized users cannot access growth data.
 
-### 10.2 Maternal Health (Pregnancy Self-Logging & Worker Support)
-**User Story:** Pregnant woman logs checkups and pregnancy details to detect risks early.  
-**Success Criteria:**
-- Self-logging of visits, BP, symptoms allowed.
-- Health workers flag high-risk cases.
-- Alerts sent when risk indicators exceed thresholds.  
-**Failure Conditions:**
-- Invalid or incomplete entries rejected.
-- Alerts fail if rules missing.
+### Maternal Health (Pregnancy Self-Logging & Worker Support)
+**User Story:** Pregnant women will log their checkups and pregnancy details so that risks can be detected early.
+
+**Success:**
+- Self-logging of visits, BP, and symptoms is allowed.
+- Health workers can flag high-risk cases.
+- Alerts are sent when risk indicators exceed thresholds.
+
+**Failure:**
+- Invalid or incomplete entries are rejected.
+- Alerts fail if rules are missing.
 - Unauthorized users cannot access maternal data.
 
-### 10.3 Diet Recommendations & Intervention Plans
-**User Story:** Health specialist provides nutrition/diet plans for children and mothers.  
-**Success Criteria:**
-- Doctors upload diet charts.
-- Parents receive recommendations in local language.
-- NGO can plan food distribution.  
-**Failure Conditions:**
-- Invalid or incomplete diet data rejected.
-- Notifications fail if rules missing.
-- Unauthorized access blocked.
+### Diet Recommendations & Intervention Plans
+**User Story:** As a health specialist, I want to provide nutrition/diet plans so that children and mothers receive balanced food.
 
-### 10.4 Reports & Analytics (Nutrition + Maternal)
-**User Story:** Admin wants nutrition and maternal health reports for resource planning.  
-**Success Criteria:**
-- Generates charts for malnutrition and high-risk pregnancies.
+**Success:**
+- Doctors can upload diet charts.
+- Parents receive recommendations in local language.
+- NGO can plan food distribution.
+
+**Failure:**
+- Invalid or incomplete diet data is rejected.
+- Notifications fail if rules are missing.
+- Unauthorized access to diet plans is blocked.
+
+### Reports & Analytics (Nutrition + Maternal)
+**User Story:** As an admin, I want to see nutrition and maternal health reports so that resource allocation can be planned.
+
+**Success:**
+- Generates charts for malnutrition rates and high-risk pregnancies.
 - Filters data by district/region.
-- Supports export to PDF/Excel.  
-**Failure Conditions:**
+- Supports export to PDF/Excel.
+
+**Failure:**
 - Invalid filters trigger errors.
 - Offline database prevents report generation.
-- Unauthorized access blocked.
+- Unauthorized access to reports is blocked.
 
 ---
 
-## 3.4 Women’s Safety, Health, and Education Monitoring
+## Women’s Safety, Health, and Education Monitoring
 
-### 3.4.1 Feature 7: Women’s Safety & Incident Reporting
+### Feature 7: Women’s Safety & Incident Reporting
 
-#### 7.8.1 Report Harassment, Violence, or Abuse
-**User Story:** Worker reports harassment, domestic violence, or abuse for timely action.  
-**Success Criteria:**
+#### Report Harassment, Violence, or Abuse
+**User Story:** As a worker, I want to report harassment, domestic violence, or abuse cases so that timely action can be taken.
+
+**Success:**
 - Reports validated and stored securely.
 - Alerts sent to authorities/admin.
 - Severity level recorded.
-- Case follow-up tracked.  
-**Failure Conditions:**
-- Missing fields → “Incomplete report.”
-- Invalid data → “Invalid submission.”
-- Unauthorized access → “Not authorized.”
+- Case follow-up tracked.
 
-#### 7.8.2 Report Early Marriage & Dowry Cases
-**User Story:** Worker reports early marriage and dowry cases for preventive measures.  
-**Success Criteria:**
+**Failure:**
+- If Missing fields then “Incomplete report.”
+- If Invalid data then “Invalid submission.”
+- If Unauthorized access then “Not authorized.”
+
+#### Report Early Marriage & Dowry Cases
+**User Story:** As a worker, I want to report early marriage and dowry cases so that preventive measures can be taken.
+
+**Success:**
 - Case details logged with location/date.
 - Alerts sent to local authorities.
-- Follow-up reminders generated.  
-**Failure Conditions:**
-- Missing details → “Case details required.”
-- System failure → “Unable to submit report.”
+- Follow-up reminders generated.
 
-### 3.4.2 Feature 8: Women’s Health & Education Monitoring
+**Failure:**
+- If Missing details then “Case details required.”
+- If System failure then “Unable to submit report.”
 
-#### 8.9.1 Log Medical Checkups & Vaccinations
-**User Story:** Worker records women’s medical checkups and vaccination details.  
-**Success Criteria:**
-- Records saved with date & health provider.
+### Feature 8: Women’s Health & Education Monitoring
+
+#### Log Medical Checkups & Vaccinations
+**User Story:** As a worker, I want to record women’s medical checkups and vaccination details so that health progress can be tracked.
+
+**Success:**
+- Records saved with date & health provider details.
 - Alerts for missed vaccinations.
-- Admin can view consolidated reports.  
-**Failure Conditions:**
-- Missing fields → “Please fill health details.”
-- Save failure → “Unable to log record.”
+- Admin can view consolidated health reports.
 
-#### 8.9.2 Maternal Health Tracking
-**User Story:** Worker tracks maternal health (pregnancy, complications, safe delivery).  
-**Success Criteria:**
+**Failure:**
+- If Missing fields then “Please fill health details.”
+- If Save failure then “Unable to log record.”
+
+#### Maternal Health Tracking
+**User Story:** As a worker, I want to track maternal health (pregnancy status, complications, safe delivery) so that risks can be minimized.
+
+**Success:**
 - Pregnancy details saved with risk indicators.
-- Alerts for checkups/emergencies.
-- Reports exportable by admin.  
-**Failure Conditions:**
-- Missing fields → “Incomplete maternal record.”
-- Data fetch failure → “Error loading maternal health.”
+- Alerts for required checkups or emergencies.
+- Reports exportable by admin.
 
-#### 8.9.3 Record School Enrollment
-**User Story:** Worker logs women’s school enrollment to measure education access.  
-**Success Criteria:**
+**Failure:**
+- If Missing fields then “Incomplete maternal record.”
+- If Data fetch failure then “Error loading maternal health.”
+
+#### Record School Enrollment
+**User Story:** As a worker, I want to log women’s school enrollment so that education access can be measured.
+
+**Success:**
 - Enrollment details stored with student profile.
 - Alerts for new registrations.
-- Data viewable by location/school.  
-**Failure Conditions:**
-- Missing data → “Enrollment details required.”
-- Save error → “Unable to record enrollment.”
+- Data viewable by location/school.
 
-#### 8.9.4 Track Attendance & Dropouts
-**User Story:** Worker tracks attendance and dropout cases to plan interventions.  
-**Success Criteria:**
+**Failure:**
+- If Missing data then “Enrollment details required.”
+- If Save error then “Unable to record enrollment.”
+
+#### Track Attendance & Dropouts
+**User Story:** As a worker, I want to track attendance and dropout cases so that intervention can be planned.
+
+**Success:**
 - Daily/weekly attendance recorded.
 - Alerts for repeated absences/dropouts.
-- Dropout statistics shown on reports.  
-**Failure Conditions:**
-- Missing fields → “Attendance data incomplete.”
-- Fetch error → “Unable to load attendance.”
+- Dropout statistics shown on reports.
 
-## 3.5 NGO Worker Data & Monitoring
+**Failure:**
+- If Missing fields then “Attendance data incomplete.”
+- If Fetch error then “Unable to load attendance.”
 
-The system enables NGO workers to efficiently manage and monitor welfare programs for children and women. It provides tools for data entry, incident reporting, emergency response, communication, and progress tracking, ensuring accurate records and timely actions.
+---
 
-### 3.5.1 NGO Worker Data & Monitoring Management
+## NGO Worker Data & Monitoring
 
-#### 5.6.1 NGO Worker Dashboard
-**User Story:** As an NGO worker, I want to see a dashboard with child/women data and alerts so that I can quickly understand the welfare situation in my assigned district.  
-**Success Criteria:**
+The system enables workers to efficiently manage and monitor welfare programs for children and women. It provides tools for data entry, incident reporting, emergency response, communication, and progress tracking, ensuring accurate records and timely actions.
+
+### NGO Worker Data & Monitoring Management
+
+#### NGO Worker Dashboard
+**User Story:** As an NGO worker, I want to see a dashboard with child/women data and alerts so that I can quickly understand the welfare situation in my assigned district.
+
+**Success:**
 - Dashboard loads with real-time statistics (vaccinated children, pending incidents, alerts).
 - Notifications and alerts are clearly displayed.
-- Worker can filter data by district, age group, or program type.  
-**Failure Conditions:**
+- The worker can filter data by district, age group, or program type.
+
+**Failure:**
 - If the database is offline, the dashboard fails to load.
 - Alerts are not displayed if notification rules are missing.
 - Unauthorized users cannot access the dashboard.
 
-#### 5.6.2 Child & Women Data Entry
-**User Story:** As an NGO worker, I want to record and update children’s and women’s welfare data so that accurate records are maintained for my district.  
-**Success Criteria:**
+#### Child & Women Data Entry
+**User Story:** As an NGO worker, I want to record and update children’s and women’s welfare data so that accurate records are maintained for my district.
+
+**Success:**
 - Data entry forms validate inputs before submission.
 - Records are saved in the database, and a confirmation message is displayed.
-- Workers can update only their assigned district’s data.  
-**Failure Conditions:**
+- Workers can update only their assigned district’s data.
+
+**Failure:**
 - Missing or invalid fields trigger error messages.
 - Attempts to update other districts’ data are denied.
 - Database errors prevent data saving.
 
-#### 5.6.3 Reports & Monitoring (NGO Level)
-**User Story:** As an NGO worker, I want to generate district-specific reports and charts so that I can monitor the progress of child and women welfare programs.  
-**Success Criteria:**
+#### Reports & Monitoring (NGO Level)
+**User Story:** As an NGO worker, I want to generate district-specific reports and charts so that I can monitor the progress of child and women welfare programs.
+
+**Success:**
 - Reports display correct health, education, and welfare data.
 - Charts visualize trends in vaccination, school attendance, or incident reports.
-- Reports can be exported to PDF or Excel format.  
-**Failure Conditions:**
+- Reports can be exported to PDF or Excel format.
+
+**Failure:**
 - Invalid filters trigger error messages.
 - Reports fail if the database is offline.
 - Attempts to view other districts’ data are blocked.
 
----
+### Feature 6: NGO Worker Incident & Communication Management
 
-### 3.5.2 Feature 6: NGO Worker Incident & Communication Management
+#### Incident Reporting
+**User Story:** As an NGO worker, I want to report harassment, domestic violence, dowry, or early marriage cases so that authorities can be alerted quickly.
 
-#### 6.7.1 Incident Reporting
-**User Story:** As an NGO worker, I want to report harassment, domestic violence, dowry, or early marriage cases so that authorities can be alerted quickly.  
-**Success Criteria:**
+**Success:**
 - Incident reports are validated and saved in the database.
 - Alerts are sent to the admin and relevant responders.
-- Case status can be updated later by authorized users.  
-**Failure Conditions:**
+- Case status can be updated later by authorized users.
+
+**Failure:**
 - Incomplete or invalid incident data is rejected.
 - Unauthorized users are blocked from submitting reports.
 - Alerts are not sent if notification rules are missing.
 
-#### 6.7.2 Emergency Contacts & Alerts
-**User Story:** As an NGO worker, I want to access emergency contacts and receive alerts so that I can respond quickly to urgent cases.  
-**Success Criteria:**
+#### Emergency Contacts & Alerts
+**User Story:** As an NGO worker, I want to access emergency contacts and receive alerts so that I can respond quickly to urgent cases.
+
+**Success:**
 - Emergency contact list loads with quick call/email options.
 - System generates alerts for emergencies.
-- All emergency actions are logged for tracking.  
-**Failure Conditions:**
+- All emergency actions are logged for tracking.
+
+**Failure:**
 - Contacts are unavailable if the database is offline.
 - Alerts fail if rules are not configured.
 - Unauthorized users cannot access emergency contacts.
 
-#### 6.7.3 Communication with Admin
-**User Story:** As an NGO worker, I want to send messages and feedback to Admin so that I can share field updates or request support.  
-**Success Criteria:**
+#### Communication with Admin
+**User Story:** As an NGO worker, I want to send messages and feedback to Admin so that I can share field updates or request support.
+
+**Success:**
 - Messages are saved in the database.
 - Admin is notified, and responses are visible to the NGO worker.
-- Workers can track the status of their messages.  
-**Failure Conditions:**
+- Workers can track the status of their messages.
+
+**Failure:**
 - Invalid or empty messages are rejected.
 - Unauthorized access is blocked.
 - Database failure prevents message delivery.
+
 
 
 ---
