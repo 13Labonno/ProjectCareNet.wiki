@@ -42,15 +42,16 @@
    2.3 Operating Environment  
    2.4 Constraints  
    2.5 Assumptions and Dependencies  
-4. Functional Requirements and User Stories  
-| Revision | Date          | Description of Change          | Author                   |
-|----------|---------------|-------------------------------|--------------------------|
-| 1.0      | 10 Sept 2025  | Initial Draft                 | Ameer, Labo              |
-| 1.1      | 12 Sept 2025  | Added Chapter 2 content       | Sunehra Tabas            |
-| 1.2      | 14 Sept 2025  | Updated Chapter 3 functional requirements | Rabeya Islam R   |
-| 1.3      | 16 Sept 2025  | Final review                  | Nasrat, Aurnab, Ri       |
 
-      |                                                      
+# Revision History
+
+| Revision | Date         | Description of Change                         | Author                                |
+|----------|-------------|-----------------------------------------------|--------------------------------------|
+| 1.0      | 10 Sept 2025 | Initial Draft                                 | Ameer, Labonno                        |
+| 1.1      | 12 Sept 2025 | Added Chapter 2 content                       | Sunehra Tabassum                      |
+| 1.2      | 14 Sept 2025 | Updated Chapter 3 functional requirements    | Rabeya Islam Rima                      |
+| 1.3      | 16 Sept 2025 | Final review                                  | Nasrat, Aurnab, Rima, Sunehra, Labonno |
+                                                     
 
 # Chapter 1: Introduction
 
